@@ -36,5 +36,14 @@ build/
 ### VS Code ###
 .vscode/
 # Local application configuration and secrets
-src/main/resources/application.properties
 src/main/resources/application-local.properties
+src/main/resources/application-secret.properties
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
