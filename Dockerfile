@@ -1,4 +1,4 @@
-FROM eclipse-temurin:22-jdk AS build
+FROM eclipse-temurin:24-jdk AS build
 WORKDIR /app
 
 COPY . .
@@ -6,7 +6,7 @@ COPY . .
 RUN chmod +x mvnw
 RUN ./mvnw clean package -DskipTests
 
-FROM eclipse-temurin:22-jre
+FROM eclipse-temurin:24-jre
 WORKDIR /app
 
 COPY --from=build /app/target/*.jar app.jar
